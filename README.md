@@ -11,13 +11,26 @@ I'm a Computer Science graduate specializing in Data Science, currently building
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Technologies & Tools
 
-- **Programming:** Java, JavaScript, Python (Basics)
-- **Java:** Core Java, OOP, Collections, Exception Handling, Multithreading
-- **Database:** SQL, MySQL
-- **Web:** HTML, CSS, Bootstrap, React
-- **Tools:** IntelliJ IDEA, Eclipse, VS Code, Git, GitHub
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,javascript" alt="Java, Python, JavaScript" />
+</p>
+
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,bootstrap" alt="HTML, CSS, React, Bootstrap" />
+</p>
+
+### Database & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,idea,eclipse" alt="MySQL, Git, GitHub, VS Code, IntelliJ IDEA, Eclipse" />
+</p>
+
+**Core Java:** OOP, Collections, Exception Handling, Multithreading  
+**Database:** SQL, MySQL  
+**Currently learning:** JDBC and Java Full Stack Development
 
 ---
 
